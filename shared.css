@@ -8,6 +8,8 @@ a:hover{text-decoration:underline}
 header.top{background:var(--primary-d);color:#fff;border:3px solid var(--line);border-radius:10px;padding:28px 26px;box-shadow:7px 7px 0 var(--line)}
 header.top h1{margin:0 0 8px;font-size:clamp(24px,4vw,36px);letter-spacing:-1px}
 header.top p{margin:0;color:#e4e9ff;font-size:15px}
+header.top .site-url{margin-top:10px;font-size:13.5px;font-weight:700}
+header.top .site-url a{color:var(--yellow)}
 .nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .nav a{color:var(--ink);font-size:14px;font-weight:700;background:#fff;border:2px solid var(--line);padding:6px 13px;border-radius:999px}
 .nav a:hover{background:var(--yellow);text-decoration:none}
