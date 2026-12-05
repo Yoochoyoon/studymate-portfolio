@@ -4,12 +4,17 @@
 <meta charset="UTF-8">
 <title>AI 활용 방법 — 스터디메이트</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
 <link rel="stylesheet" href="shared.css">
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
+  <header class="top c-blue">
+    <div class="masthead"><span>AI-DEAS 학습동아리 · 스터디메이트</span><span>PART 1 · AI 활용 방법</span></div>
     <h1>AI 활용 방법</h1>
+    <span class="sticker">5건 <br>바로잡음</span>
     <p>어떤 AI를 어디에 썼고, 써 보면서 무엇을 고쳐 나갔는가</p>
     <nav class="nav">
       <a href="index.html">홈</a>
@@ -18,6 +23,15 @@
       <a href="result.html">협업·성과</a>
     </nav>
   </header>
+
+  <div class="key">
+    <span class="label">이 페이지의 핵심</span>
+    <ol>
+      <li><span>목적에 따라 <mark>AI 4개를 나눠 썼다</mark> — 요약·검증은 ChatGPT·클로드, 즉석 질문은 제미나이, 공부법 탐색은 팩트챗.</span></li>
+      <li><span>시행착오 끝에 <mark>요약 → 교재 대조 → 예상 문제</mark> 3단계로 세 사람의 공부법을 통일했다.</span></li>
+      <li><span>"교재와 다르거나 빠진 부분이 있는지 확인해줘" 한 문장으로 <mark>오류·누락 5건</mark>을 실제로 찾아 고쳤다.</span></li>
+    </ol>
+  </div>
 
   <div class="card">
     <h2>사용한 AI 도구</h2>
@@ -64,28 +78,28 @@
     <div class="trial">
       <div class="box bad"><b>문제</b>첫 질문의 AI 답변이 분량이 많고 유니티 코드 중심이어서, 전공이 다른 팀원이 자기 과목에 바로 적용하기 어려웠다.</div>
       <div class="arrow">→</div>
-      <div class="box good"><b>개선</b>답변을 그대로 쓰지 않고 공통 구조(요약 요청 → 직접 설명 → 설계 질문 → 변형 문제)만 뽑아 전공별로 질문을 다시 썼다. '한 번에 한 가지만 질문하기'를 기록 양식의 원칙으로 넣었다.</div>
+      <div class="box good"><b>개선</b>답변을 그대로 쓰지 않고 공통 구조(요약 요청 → 직접 설명 → 설계 질문 → 변형 문제)만 뽑아 전공별로 질문을 다시 썼다. <mark>'한 번에 한 가지만 질문하기'</mark>를 기록 양식의 원칙으로 넣었다.</div>
     </div>
 
     <h4>② 같은 질문인데 사람마다 결과 수준이 달랐다</h4>
     <div class="trial">
       <div class="box bad"><b>문제</b>프롬프트 표현에 따라 요약의 깊이와 정확도가 달라져, 팀원마다 결과물 수준에 차이가 생겼다.</div>
       <div class="arrow">→</div>
-      <div class="box good"><b>개선</b>'핵심 개념 요약 요청 → 교재 대조 질문' 2단계 순서를 기록 양식에 명시해, 세 사람이 같은 순서로 질문하게 했다.</div>
+      <div class="box good"><b>개선</b><mark>'핵심 개념 요약 요청 → 교재 대조 질문' 2단계 순서</mark>를 기록 양식에 명시해, 세 사람이 같은 순서로 질문하게 했다.</div>
     </div>
 
     <h4>③ AI가 만든 문제를 그대로 믿을 수 없었다</h4>
     <div class="trial">
       <div class="box bad"><b>문제</b>AI가 만든 예상 문제 중 일부는 교재 범위를 벗어나거나 정답이 모호해, 직접 교재와 대조해 정답을 다시 확인해야 했다.</div>
       <div class="arrow">→</div>
-      <div class="box good"><b>개선</b>범위를 벗어나거나 정답이 모호한 문항은 빼고, 문제를 만든 뒤에는 교재의 페이지·표 번호를 함께 확인하는 절차를 추가했다.</div>
+      <div class="box good"><b>개선</b>범위를 벗어나거나 정답이 모호한 문항은 빼고, 문제를 만든 뒤에는 <mark>교재의 페이지·표 번호를 함께 확인하는 절차</mark>를 추가했다.</div>
     </div>
 
     <h4>④ 다른 전공의 용어가 낯설었다</h4>
     <div class="trial">
       <div class="box bad"><b>문제</b>GET/POST 방식, 기형발생물질처럼 다른 전공 팀원에게 생소한 용어는 AI 요약만으로는 설명이 부족했다.</div>
       <div class="arrow">→</div>
-      <div class="box good"><b>개선</b>설명을 시작하기 전에 생소한 용어를 AI로 한 줄 정의를 받아 먼저 공유했다.</div>
+      <div class="box good"><b>개선</b>설명을 시작하기 전에 <mark>생소한 용어를 AI로 한 줄 정의</mark>를 받아 먼저 공유했다.</div>
     </div>
 
     <h4>AI 결과물을 보완한 방법</h4>
@@ -106,11 +120,12 @@
       <tr><td class="nw">유초윤</td><td>백엔드프로그래밍 4장 — 폼 태그와 입력 요소</td><td>교재 PDF 표 4-4의 속성명이 'row'로 본문과 다르고, 표 4-5의 메서드명 철자가 실제(getParameterMap())와 다름</td><td>본문대로 'rows', 실제 메서드명 'getParameterMap()'으로 수정</td></tr>
       <tr><td class="nw">이소화</td><td>발달심리 7주차 — 태내발달 / 출산과 신생아</td><td>탈리도마이드 같은 기형유발물질 사례와 분만의 3단계 명칭이 빠짐</td><td>강의자료 기준으로 사례와 개구기·출산기·후산기 명칭 추가</td></tr>
     </table>
+    <div class="pull">“요약은 받되, <span class="hl">반드시 교재와 맞춰본다.</span>”<cite>다섯 번의 수정이 만든 팀의 공부 원칙</cite></div>
   </div>
 
   <div class="card">
     <h2>공통 프롬프트 기록 양식</h2>
-    <p>날짜·작성자·학습 주제·단계(1~3단계)·사용한 프롬프트·AI 답변 요약·수정·보완 내용·최종 반영 내용을 모두 기록하는 엑셀 양식을 만들어, 공부할 때마다 세 사람의 프롬프트 사용 기록을 한곳에 모았다. 기록해 둔 내용은 다음 활동 보고서를 쓸 때 그대로 가져다 썼다.</p>
+    <p>날짜·작성자·학습 주제·단계(1~3단계)·사용한 프롬프트·AI 답변 요약·수정·보완 내용·최종 반영 내용을 모두 기록하는 <mark>엑셀 양식</mark>을 만들어, 공부할 때마다 세 사람의 프롬프트 사용 기록을 한곳에 모았다. 기록해 둔 내용은 다음 활동 보고서를 쓸 때 그대로 가져다 썼다.</p>
   </div>
 
   <footer>AI-DEAS 학습동아리 · 스터디메이트</footer>
