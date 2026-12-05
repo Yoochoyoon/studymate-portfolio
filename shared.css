@@ -48,6 +48,12 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
 .zoom{display:block;cursor:zoom-in}
 .zoom:hover img{opacity:.88}
 @media (max-width:600px){
+  .card{padding:18px 16px;overflow-wrap:anywhere}
+  table.t{font-size:13px}
+  table.t th,table.t td{padding:7px 8px}
+  table.t th{white-space:normal}
+  table.t tr>:first-child{overflow-wrap:normal;word-break:keep-all}
+  table.t .nw{white-space:normal;word-break:keep-all;overflow-wrap:normal}
   .flow{flex-direction:column;align-items:stretch}
   .flow .arrow{transform:rotate(90deg);align-self:center;line-height:1}
   .trial{grid-template-columns:1fr}
