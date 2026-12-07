@@ -207,6 +207,11 @@ footer{text-align:center;color:var(--ink);font-size:13px;font-weight:700;margin-
   .keep,.key,.stats,.pull,header.top,figure,.trial,.quote,.found,tr,.flow .step,.voice,.stat{break-inside:avoid}
   h2,h4{break-after:avoid}
   a{color:inherit}
+  .card{break-inside:avoid}
+  .subject{break-inside:avoid}
+  .card.p-red,.card.p-yellow{break-before:page}
+  .card.p-blue{break-inside:auto}
+  table.t{break-inside:avoid}
   .print-page{break-before:page}
   footer{display:none}
 }
